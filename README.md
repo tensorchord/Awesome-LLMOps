@@ -204,6 +204,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 | [wardcat](https://github.com/oguzhantopcu0/wardcat) | On-premises PII and sensitive-data detection and masking for LLM and RAG workflows, combining regex, NER, and optional local LLMs with reversible masking. | ![GitHub Badge](https://img.shields.io/github/stars/oguzhantopcu0/wardcat?style=flat-square) |
 
 **[⬆ back to ToC](#table-of-contents)**
+| [Browser use Permission Layer](https://github.com/49Agents/browser-use-permission-layer) | Permission layer for browser-driving AI agents: free rules settle most steps, and steps that pay, send, delete, upload or accept terms wait for one-click human approval. | ![GitHub Badge](https://img.shields.io/github/stars/49Agents/browser-use-permission-layer.svg?style=flat-square) |
 
 ### Observability
 

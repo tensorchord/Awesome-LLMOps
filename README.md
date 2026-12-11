@@ -372,6 +372,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 **[⬆ back to ToC](#table-of-contents)**
 
 ## Search
+| [Verovo](https://github.com/roy-tong/Verovo)                                  | Open-source AI spend verification and task economics: audit agent logs, prompt-cache billing discrepancies, and supplier invoices back to accepted tasks. |
 
 ### Hybrid search
 | Project                                                   | Details                                                                                                                                                                                                                                                                                       | Repository                                                                                            |

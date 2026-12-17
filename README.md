@@ -394,6 +394,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 
 
 **[⬆ back to ToC](#table-of-contents)**
+| [Suprsonic](https://suprsonic.ai) | Unified AI agent tool & data gateway (26 live web search/Maps, JS scraping, screenshots, transcription, subtitles, video download, TTS, and enrichment endpoints) via REST, Python/TS SDKs, hosted MCP (`suprsonic.ai/v1/mcp`), and keyless x402/MPP pay-per-call. | ![GitHub Badge](https://img.shields.io/github/stars/O-mega-Enterprise/suprsonic-mcp.svg?style=flat-square) |
 
 ## Search
 

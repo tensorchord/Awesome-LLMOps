@@ -686,6 +686,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 
 | Project                                             | Details                                                                        | Repository                                                                                       |
 | --------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| [argus-iris](https://github.com/smk762/argus-iris) | VRAM-aware GPU lease broker for homelabs and mixed NVIDIA GPU fleets with priorities, schedules, keepalive, and NVML-verified idle-kill. | ![GitHub Badge](https://img.shields.io/github/stars/smk762/argus-iris.svg?style=flat-square) |
 | [Kueue](https://github.com/kubernetes-sigs/kueue)   | Kubernetes-native Job Queueing.                                                | ![GitHub Badge](https://img.shields.io/github/stars/kubernetes-sigs/kueue.svg?style=flat-square) |
 | [PAI](https://github.com/microsoft/pai)             | Resource scheduling and cluster management for AI (Open-sourced by Microsoft). | ![GitHub Badge](https://img.shields.io/github/stars/microsoft/pai.svg?style=flat-square)         |
 | [Slurm](https://github.com/SchedMD/slurm)           | A Highly Scalable Workload Manager.                                            | ![GitHub Badge](https://img.shields.io/github/stars/SchedMD/slurm.svg?style=flat-square)         |

@@ -394,6 +394,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 
 
 **[⬆ back to ToC](#table-of-contents)**
+| [Free Model Aggregator](https://github.com/AryanPatelx/free-model-aggregator) | MIT-licensed Node.js 24 CLI and library for offline AI chat format conversion across OpenAI, Anthropic, and Gemini schemas, model capability comparison, and live text routing through Ollama or OpenRouter with explicit failover. | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) |
 
 ## Search
 

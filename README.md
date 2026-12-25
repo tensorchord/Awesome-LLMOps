@@ -404,6 +404,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 | [MemorySync](https://github.com/memorysyncio/memorysync-cursor-starter) | Persistent multi-tenant memory layer and MCP server for AI coding assistants with sub-50ms hybrid recall. | [![GitHub Badge](https://img.shields.io/github/stars/memorysyncio/memorysync-cursor-starter.svg?style=flat-square)](https://github.com/memorysyncio/memorysync-cursor-starter) |
 | [PipesHub](https://github.com/pipeshub-ai/pipeshub-ai) | Enterprise search for LLMs and agents: hybrid and knowledge-graph retrieval over 30+ workplace sources, with source permissions enforced and an MCP server. | ![GitHub Badge](https://img.shields.io/github/stars/pipeshub-ai/pipeshub-ai.svg?style=flat-square) |
 | [Remio](https://remio.ai/)                                | Local-first personal knowledge base that pre-parses files, webpages, recordings, notes, emails, messages, and images into indexed and vector-retrievable context for faster AI search and agent workflows, reducing repeated raw-file scans and context-token cost. |                                                                                                       |
+| [WikiVectors](https://wikivectors.com) | Hourly-fresh English Wikipedia hybrid search, cited answers, infobox facts, tables, and change feed for AI apps and agents via REST API, Python/JS/Go SDKs, and hosted MCP server (1,000 free calls/mo, then $1/1,000 prepaid; CC BY-SA 4.0 revision permalinks). | |
 
 
 ### Vector search

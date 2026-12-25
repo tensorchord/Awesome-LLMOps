@@ -797,6 +797,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 | [agent-opt](https://github.com/future-agi/agent-opt) | Automated optimization engine for improving agent workflows using feedback-driven iterative refinements. | ![GitHub Badge](https://img.shields.io/github/stars/future-agi/agent-opt?style=flat-square) |
 | [cap-evolve](https://github.com/skillberry-ai/cap-evolve) | Optimize agentic capabilities with agents. Reflective optimizer for AI agent prompts, tool code, MCP tool surfaces, and skill packages; learning from evaluation traces, val-only significance gate with a sealed test split scored once. Adapters for τ²-bench, SWE-bench, SkillsBench. Zero runtime deps, Apache-2.0. | ![GitHub Badge](https://img.shields.io/github/stars/skillberry-ai/cap-evolve.svg?style=flat-square) |
 | [reliopt](https://github.com/obielin/reliopt) | Reliability-constrained, multi-objective optimization for LLM/agent programs — contract-gated Pareto frontiers instead of a single blended score. | ![GitHub Badge](https://img.shields.io/github/stars/obielin/reliopt.svg?style=flat-square) |
+| [Shortwire](https://github.com/Flupke1988/shortwire) | A single appended instruction that shortens LLM answers (~12% on short tasks) to cut output-token cost; provider-agnostic, zero deps. | [![GitHub Badge](https://img.shields.io/github/stars/Flupke1988/shortwire.svg?style=flat-square)] |
 
 
 **[⬆ back to ToC](#table-of-contents)**

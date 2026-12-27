@@ -396,6 +396,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 **[⬆ back to ToC](#table-of-contents)**
 
 ## Search
+- [IPtorch](https://iptorch.com/mechanical-prior-art-search) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 ### Hybrid search
 | Project                                                   | Details                                                                                                                                                                                                                                                                                       | Repository                                                                                            |

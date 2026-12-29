@@ -204,6 +204,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 | [wardcat](https://github.com/oguzhantopcu0/wardcat) | On-premises PII and sensitive-data detection and masking for LLM and RAG workflows, combining regex, NER, and optional local LLMs with reversible masking. | ![GitHub Badge](https://img.shields.io/github/stars/oguzhantopcu0/wardcat?style=flat-square) |
 
 **[⬆ back to ToC](#table-of-contents)**
+- [HookGuard](https://github.com/NGrey9/hookguard) - Zero-dependency, local-first webhook signature verifier (7 schemes), `O(n)` static handler security auditor (SARIF 2.1.0), loopback chaos runner, and read-only `stdio` MCP server (`io.github.NGrey9/hookguard`).
 
 ### Observability
 

@@ -467,6 +467,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 | [AIDE](https://github.com/WecoAI/aideml)            | Open-source ML engineering agent that uses tree search to explore solution spaces. Automates machine learning experimentation from data analysis to model training. [Paper](https://arxiv.org/abs/2502.13138). | ![GitHub Badge](https://img.shields.io/github/stars/WecoAI/aideml.svg?style=flat-square)        |
 | [Kapso](https://github.com/Leeroo-AI/kapso) | Long-running agents that optimize AI and Data systems, and learn from every experience. \#1 open-source on MLE-Bench; ALE-Bench; RelBench. | ![GitHub Badge](https://img.shields.io/github/stars/Leeroo-AI/kapso.svg?style=flat-square) |
 | [webcmd](https://github.com/agentrhq/webcmd) | Self-learning browser infrastructure for AI coding agents that compiles site navigation into deterministic per-site CLI commands. | ![GitHub Badge](https://img.shields.io/github/stars/agentrhq/webcmd.svg?style=flat-square) |
+| [ChronoVM](https://github.com/apenugon/chronovm) | Bare-metal Linux 6.12 KVM microVMs & Tier-0 Wasm sandboxes for AI coding agent swarms with ~2 ms Merkle CoW forking, live CPU/RAM scaling, 50 ms 3-way merges, $0/hr sleep, and hosted MCP + SDKs |
 
 ## Training
 

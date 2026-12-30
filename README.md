@@ -116,6 +116,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 | [SmolVLA](https://huggingface.co/blog/smolvla)            | A compact ~450M parameter VLA by Hugging Face, designed to be computationally efficient and accessible, running on consumer GPUs or CPUs. Part of the LeRobot ecosystem.                                   |                                                                                                        |
 
 ## Serving
+- [GikyAPI](https://gikyapi.com/) - Unified pay-as-you-go API gateway and MCP server for 54+ generative video, image, audio, and 3D models (Google Flow AI, Seedance 2.5, Wan 3, Kling, Veo, Nano Banana) with OpenAPI 3.1 specs and multi-language SDKs.
 
 ### Large Model Serving
 

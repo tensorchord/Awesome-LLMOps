@@ -391,7 +391,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 | [ai-evaluation](https://github.com/future-agi/ai-evaluation) | Evaluation framework for automated, reproducible scoring of LLM, agent, and workflow performance. | ![GitHub Badge](https://img.shields.io/github/stars/future-agi/ai-evaluation?style=flat-square) |
 | [future-agi](https://github.com/future-agi/future-agi) | Open-source self-hostable end-to-end agent engineering and optimization platform unifying tracing, evals, simulations, datasets, gateway, and guardrails for LLM and AI agent applications. | ![GitHub Badge](https://img.shields.io/github/stars/future-agi/future-agi?style=flat-square) |
 | [Modelglass](https://modelglass.com.au) | Sourced, versioned pricing and capability data for AI models (image, language, video, audio, plus coding/science/agentic benchmark verticals) to find the cheapest model that clears a capability bar. | |
-| [RK Gateway](https://github.com/ReiKappel/rk-gateway) | Self-hosted Python/FastAPI AI gateway with OpenAI- and Anthropic-compatible APIs, lower-cost/flagship routing, exact-match response caching, per-key USD budgets, and a loop guard for coding agents. | ![GitHub Badge](https://img.shields.io/github/stars/ReiKappel/rk-gateway.svg?style=flat-square) |
+| [RK Gateway](https://github.com/ReiKappel/rk-gateway-public) | Self-hosted Python/FastAPI AI gateway with OpenAI- and Anthropic-compatible APIs, lower-cost/flagship routing, exact-match response caching, per-key USD budgets, and a loop guard for coding agents. | ![GitHub Badge](https://img.shields.io/github/stars/ReiKappel/rk-gateway-public.svg?style=flat-square) |
 
 
 **[⬆ back to ToC](#table-of-contents)**

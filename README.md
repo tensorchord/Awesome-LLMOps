@@ -626,6 +626,7 @@ An awesome & curated list of the best LLMOps tools for developers.
 | [FastDatasets](https://github.com/ZhuLinsen/FastDatasets) | A powerful tool for creating high-quality training datasets for Large Language Models. | ![GitHub Badge](https://img.shields.io/github/stars/ZhuLinsen/FastDatasets.svg?style=flat-square) |
 | [fastdocparse](https://github.com/pranjalparmar/fastdocparse) | Extracts structured data from documents with an LLM, then grounds every field against the source text to flag hallucinated values automatically. | ![GitHub Badge](https://img.shields.io/github/stars/pranjalparmar/fastdocparse.svg?style=flat-square) |
 | [Sugo](https://github.com/Muralnick/sugo) | Local-first, offline tool that cleans and converts PDFs, Office files, screenshots and images into compact Markdown for LLM/RAG pipelines, stripping repeated headers/footers and tracking noise while recording every removal. | ![GitHub Badge](https://img.shields.io/github/stars/Muralnick/sugo.svg?style=flat-square) |
+| [crawlapi](https://github.com/crawlapi-dev/crawl) | Web scraping API, CLI, and MCP server that converts public URLs, JS pages, PDFs, Office documents, YouTube transcripts, and X posts into clean markdown or custom JSON Schema for RAG and LLM pipelines. |
 
 **[⬆ back to ToC](#table-of-contents)**
 
